@@ -1,6 +1,6 @@
 export function Todos({ todos }) {
   //todos is an array of objects
- 
+
   // if the argument is props
   // then
   // we have to do it like this
@@ -9,11 +9,10 @@ export function Todos({ todos }) {
     <div>
       {todos.map(function (todo) {
         return (
-         // <div key={todo._id}>
-         <div>
+          <div key={todo._id}>
             <h1>{todo.title}</h1>
             <h2>{todo.description}</h2>
-            <button>{todo.completed == true ? "completed" : "Mark as complete"}</button>
+            <button>{todo.completed ? "completed" : "Mark as complete"}</button>
           </div>
         );
       })}

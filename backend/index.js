@@ -49,7 +49,7 @@ app.post("/todo", async (req, res) => {
 app.get("/todos", async (req, res) => {
   try {
     const todos = await Todo.find();
-    res.json(todos);
+    res.json({todos});
   } catch (err) {
     res.status(500).json({ msg: "Server error", error: err.message });
   }
