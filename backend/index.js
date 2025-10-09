@@ -84,4 +84,45 @@ app.post("/completed", async (req, res) => {
   res.json({ msg: "Todo marked as completed", todo: updatedTodo });
 });
 
+
+
+// ✅ Mark a todo as complete (RESTful version)
+app.patch("/todos/:id/complete", async (req, res) => {
+  const { id } = req.params;
+
+  try {
+    const updatedTodo = await Todo.findByIdAndUpdate(
+      id,
+      { complete: true }, // ✅ matches schema field
+      { new: true }
+    );
+
+    if (!updatedTodo) {
+      return res.status(404).json({ msg: "Todo not found" });
+    }
+
+    res.json({ msg: "Todo marked as complete", todo: updatedTodo });
+  } catch (err) {
+    res.status(500).json({ msg: "Server error", error: err.message });
+  }
+});
+
+// DELETE a todo
+app.delete("/todos/:id", async (req, res) => {
+  const { id } = req.params;
+
+  try {
+    const deletedTodo = await Todo.findByIdAndDelete(id);
+
+    if (!deletedTodo) {
+      return res.status(404).json({ msg: "Todo not found" });
+    }
+
+    res.json({ msg: "Todo deleted successfully", todo: deletedTodo });
+  } catch (err) {
+    res.status(500).json({ msg: "Server error", error: err.message });
+  }
+});
+
+
 app.listen(3000);

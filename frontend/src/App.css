@@ -1,0 +1,115 @@
+/* ====== Global Styles ====== */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%);
+  min-height: 100vh;
+}
+
+/* ====== App Container ====== */
+.app-container {
+  max-width: 700px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.app-title {
+  color: #333;
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+/* ====== Create Todo ====== */
+.create-todo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.create-todo input {
+  padding: 12px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.create-todo input:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 8px rgba(108, 99, 255, 0.3);
+}
+
+.create-todo button {
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.create-todo button:hover {
+  background: #5848e8;
+}
+
+/* ====== Todos ====== */
+.todos-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.todo-card {
+  background: #f8f8ff;
+  border-radius: 12px;
+  padding: 15px 20px;
+  text-align: left;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.todo-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.todo-card.completed {
+  background: #d4edda;
+  border-left: 6px solid #28a745;
+}
+
+.todo-card h3 {
+  margin: 0 0 5px;
+  color: #333;
+}
+
+.todo-card p {
+  margin: 0 0 10px;
+  color: #555;
+}
+
+.todo-card button {
+  background: #ff6b6b;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.todo-card button:hover {
+  background: #fa5252;
+}
+
+.todo-card.completed button {
+  background: #28a745;
+}
