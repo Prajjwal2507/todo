@@ -30,24 +30,5 @@ This app allows users to **add, view, mark as complete, and delete todos** with 
 
 ---
 
-## 📁 Folder Structure
-
-todo-app/
-│
-├── backend/
-│ ├── app.js # Express server and routes
-│ ├── bd.js # Mongoose connection & schema
-│ ├── types.js # Zod validation schemas
-│
-├── frontend/
-│ ├── src/
-│ │ ├── App.js # Main React component
-│ │ ├── App.css # Global styles
-│ │ ├── components/
-│ │ │ ├── CreateTodo.jsx
-│ │ │ └── Todos.jsx
-│
-├── package.json
-└── README.md
 
 
